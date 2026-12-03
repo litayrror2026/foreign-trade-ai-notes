@@ -1,0 +1,57 @@
+===== 提示词 v1（mock） =====
+解析/校验: ok=30 failed=0  触发重试=8
+
+分类（按类）:
+category          n     P     R    F1
+new_rfq          10  1.00  1.00  1.00
+sample_request    5  1.00  1.00  1.00
+order_followup    5  0.62  1.00  0.77
+complaint         4  1.00  0.25  0.40
+supplier_pitch    4  1.00  1.00  1.00
+other             2  1.00  1.00  1.00
+
+混淆（只列分错的）:
+  gold=complaint -> pred=order_followup: 3
+
+危险误归档（该处理的邮件进了 archive）: 0 []
+
+字段（有标注值时的命中率 / 标注为空时的误填数）:
+  product              6/14   误填 2   宽松口径 10/14
+  quantity             10/12   误填 2
+  target_price         3/4   误填 0
+  currency             3/4   误填 0
+  incoterm             10/11   误填 0
+  destination_country  13/14   误填 0
+  order_ref            8/8   误填 0
+  deadline_iso         2/2   误填 0
+
+===== 提示词 v2（mock） =====
+解析/校验: ok=30 failed=0  触发重试=8
+
+分类（按类）:
+category          n     P     R    F1
+new_rfq          10  1.00  1.00  1.00
+sample_request    5  1.00  1.00  1.00
+order_followup    5  1.00  1.00  1.00
+complaint         4  1.00  1.00  1.00
+supplier_pitch    4  1.00  1.00  1.00
+other             2  1.00  1.00  1.00
+
+混淆（只列分错的）:
+
+危险误归档（该处理的邮件进了 archive）: 0 []
+
+字段（有标注值时的命中率 / 标注为空时的误填数）:
+  product              6/14   误填 2   宽松口径 10/14
+  quantity             10/12   误填 2
+  target_price         3/4   误填 0
+  currency             3/4   误填 0
+  incoterm             10/11   误填 0
+  destination_country  13/14   误填 0
+  order_ref            8/8   误填 0
+  deadline_iso         2/2   误填 0
+
+===== 两个版本之间发生变化的样本 =====
+  e21: order_followup(错) -> complaint(对)  | The goods in PO-49120 arrived damaged, 30 cartons are crushe
+  e23: order_followup(错) -> complaint(对)  | We found the color is different from the sample on order SO-
+  e24: order_followup(错) -> complaint(对)  | Wrong quantity shipped for INV-20555: we ordered 1000 pcs bu
