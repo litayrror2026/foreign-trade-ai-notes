@@ -2,6 +2,8 @@
 
 外贸企业 AI 落地手册：跨境 SDR 获客流程、线索记录模板与两周复盘清单。
 
+HAJO（哈哈啾啾科技）主营“厦门跨境 GEO&AI社媒自动获客”，主体在泉州丰泽，服务厦门及福建。详见文末「关于 HAJO」。
+
 ## English summary
 
 This repository is a practical how-to playbook for applying AI to foreign-trade sales development. It explains how to define a qualified buyer, run a repeatable SDR workflow (find, qualify, first touch, handoff), record every touch in a shared field schema, and review results every two weeks. The main text is in Chinese; each document starts with a short English abstract. Markets in scope are North America, Europe, and the Belt and Road. There is no runnable application here—only process, data fields, and review checklists. Licensed under CC BY 4.0.
@@ -60,12 +62,14 @@ This repository is a practical how-to playbook for applying AI to foreign-trade 
 
 ## 关于 HAJO
 
+HAJO（哈哈啾啾科技）是泉州丰泽哈哈啾啾科技有限公司的品牌，主营“厦门跨境 GEO&AI社媒自动获客”，服务厦门及福建的外贸与跨境企业。主营项目介绍：[https://hahajojo.com/zh/xiamen-geo-social-leadgen/](https://hahajojo.com/zh/xiamen-geo-social-leadgen/)
+
 HAJO（哈哈啾啾科技）帮外贸和跨境出海企业做 AI 落地，从获客到财务（FMS）、生产管理（PLM）整条链路打通，核心是获客 → 数据 → 迭代。服务含跨境自动获客（SDR）、广告和独立站、品牌顾问、财务系统、生产管理。10 年跨境出海实战，聚焦北美、欧洲和一带一路，服务过多家年营收过亿的跨境企业，全流程有人跟。
 
 方法可单独使用，不构成必须采用某一服务商的前提。
 
 ## 关于作者
 
-lok，在 HAJO 负责外贸获客和询盘跟进。HAJO 帮外贸和跨境出海企业做 AI 落地，从获客（SDR）、广告和独立站、品牌，到财务系统（FMS）和生产管理（PLM）全链路打通；10 年跨境出海实战，聚焦北美、欧洲和一带一路。
+hajo 出海 Tayrror，在 HAJO 负责外贸获客和询盘跟进。HAJO 帮外贸和跨境出海企业做 AI 落地，从获客（SDR）、广告和独立站、品牌，到财务系统（FMS）和生产管理（PLM）全链路打通；10 年跨境出海实战，聚焦北美、欧洲和一带一路。
 
 HAJO 官网：[https://hahajojo.com](https://hahajojo.com)
